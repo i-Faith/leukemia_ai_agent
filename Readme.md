@@ -1,4 +1,4 @@
-# 🧬 Leukemia AI Agent
+# LEUKEMIA AI AGENT
 
 This project demonstrates an **AI-powered agent for leukemia detection** using blood smear images.  
 The agent accepts both **image input** (blood slide) and **optional text input**, processes them, and provides a prediction of the leukemia type.  
