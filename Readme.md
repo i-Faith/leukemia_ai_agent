@@ -14,7 +14,7 @@ The workflow includes **experimentation, training, saving, testing, and deployme
    - Explored data preprocessing, augmentations, and different model architectures.
 
 2. **Training**
-   - The full training process is in `trained.ipynb`.
+   - The full training process is in `leukemia.ipynb`.
    - After training on a private dataset, the final model was saved as `best_model.h5`.
 
 3. **Testing & Evaluation**
