@@ -30,13 +30,13 @@ The workflow includes **experimentation, training, saving, testing, and deployme
 
 ## Project Structure
 
-├── leukemia.ipynb # Prototype experiments: model architecture, preprocessing trials
-├── Trained.ipynb # Full training notebook that generates best_model.h5
-├── leukemia.py # Deployment script: loads model.h5, runs Gradio interface
-├── best_model.h5 # Trained leukemia classification model
-├── Image1,Image2,Image3,Image4 # Test images used for evaluating the model
-├── slide_results.txt # Ground truth labels for test images
-└── README.md # Project documentation
+#### ├── leukemia.ipynb # Prototype experiments: model architecture, preprocessing trials and the trained model
+#### ├── Trained.ipynb # Loading the bst_model and confirming the classes
+#### ├── leukemia.py # Deployment script: loads model.h5, runs Gradio interface
+#### ├── best_model.h5 # Trained leukemia classification model
+#### ├── Image1,Image2,Image3,Image4 # Test images used for evaluating the model
+#### ├── slide_results.txt # Ground truth labels for test images
+#### └── README.md # Project documentation
 
 ## 🚀 Running the Agent
 
